@@ -1,5 +1,5 @@
 ## How To Play
-Evade the enemies firing and coming towards at you and fire at them to protect the earth.
+Evade and fire at the enemies to protect the earth
 
 ## Controls
 - A = Move player Left
